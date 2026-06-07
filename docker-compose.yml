@@ -1,0 +1,10 @@
+services:
+  hospital-readmission:
+    build: .
+    image: hospital-readmission-predictor:latest
+    working_dir: /workspace
+    volumes:
+      - ./:/workspace
+    environment:
+      PYTHONPATH: /workspace/src
+    command: ["python", "-m", "hospital_readmission.train"]

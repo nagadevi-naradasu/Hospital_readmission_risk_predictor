@@ -1,0 +1,1 @@
+shap_failed:The waterfall plot can currently only plot a single explanation, but a matrix of explanations (shape (202, 2)) was passed! Perhaps try `shap.plots.waterfall(shap_values[0])` or for multi-output models, try `shap.plots.waterfall(shap_values[0, 0])`.
